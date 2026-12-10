@@ -25,7 +25,7 @@ window.TRAVEL_JOURNAL = {
     "objectPosition": "50% 15%",
     "mobileObjectPosition": "50% 50%"
   },
-  "siteUrl": "https://bangkok-2025.chris-ingunbi.chatgpt.site",
+  "siteUrl": "https://ingunbi.github.io/2025-08-15-bangkok",
   "hubUrl": "https://inkwon-yeonju-travels.chris-ingunbi.chatgpt.site/#journeys",
   "notes": [
     {
