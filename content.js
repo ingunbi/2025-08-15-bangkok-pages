@@ -25,8 +25,8 @@ window.TRAVEL_JOURNAL = {
     "objectPosition": "50% 15%",
     "mobileObjectPosition": "50% 50%"
   },
-  "siteUrl": "https://ingunbi.github.io/2025-08-15-bangkok",
-  "hubUrl": "https://inkwon-yeonju-travels.chris-ingunbi.chatgpt.site/#journeys",
+  "siteUrl": "https://ingunbi.github.io/2025-08-15-bangkok-pages/",
+  "hubUrl": "https://ingunbi.github.io/our-travel-journal-pages/#journeys",
   "notes": [
     {
       "title": "태국에서 남긴 여섯 날",
